@@ -2,7 +2,7 @@
 
 ## Docker運用は廃止済み
 
-過去にDocker運用をやめた（Dockerfile, Dockerfile.dev, docker-compose*.yml, .dockerignore を削除し「Docker不使用」に方針転換）。`scripts/docker-setup.sh`のみ残存しているが、対応するcomposeファイルが無いため実行不可。
+過去にDocker運用をやめた（Dockerfile, Dockerfile.dev, docker-compose*.yml, .dockerignore, scripts/docker-setup.sh を削除し「Docker不使用」に方針転換）。
 
 ホスト上に`yoon2-web-web-1`という名のコンテナ（image: yoon2-web-web）が動いていることがあるが、これは廃止前のイメージの残骸。bind mountなしでコードをイメージに焼き込んだままなので、現行コードの変更は反映されない。**動作確認には使わないこと。**
 
