@@ -99,7 +99,3 @@ yoon² ear esthetic salon website design, modern dark theme, black blue white co
 ```
 yoon² ear esthetic salon homepage design mockup, dark modern aesthetic, black (#000000) background, navy blue (#1E3A5F) and electric blue (#0066FF) accents, white (#FFFFFF) text, minimalist layout, hero section with large typography, elegant card components, sophisticated navigation header, modern button designs with blue glow effects, professional spa website, clean spacing, typography-focused, mobile-first responsive design, cool and calm atmosphere, luxury feel, --ar 16:9 --style raw
 ```
-
----
-
-**詳細版**: [DESIGN_CONCEPT_PROMPT.md](./DESIGN_CONCEPT_PROMPT.md)
