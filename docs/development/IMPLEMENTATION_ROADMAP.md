@@ -9,8 +9,8 @@
 - [x] jest テスト環境 (ts-jest)
 
 ### 機能
-- [x] 公開ページ (/, /sns, /privacy)
-- [x] Google AdSense 広告
+- [x] 公開ページ (/, /about, /menu/*, /event, /sns, /privacy)
+- [x] 特別営業日 (年末年始など) セクション
 - [x] Google Ads コンバージョン計測
 - [x] SEO (構造化データ・OGP・サイトマップ)
 - [x] 画像 WebP 化・パフォーマンス最適化
@@ -18,6 +18,7 @@
 ### クリーンアップ
 - [x] 管理画面・認証・Firebase DB を削除 (シンプル構成に)
 - [x] DDD/Application/Infrastructure レイヤー削除
+- [x] Google AdSense 撤去
 - [x] analyticsService を GA4専用に軽量化
 
 ---

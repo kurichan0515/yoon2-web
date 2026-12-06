@@ -10,48 +10,27 @@ npm install
 npm cache clean --force
 ```
 
-### ポート競合 (3000番)
+### ポート競合 (4000番)
 
 ```bash
-lsof -ti:3000 | xargs kill -9
+lsof -ti:4000 | xargs kill -9
 npm run dev
-# または別ポートで起動
-PORT=3001 npm run dev
 ```
 
 ### TypeScript エラー
 
 ```bash
-npx tsc --noEmit
+npm run typecheck
 # エラー内容を確認して修正
 ```
 
-### ビルドエラー
+### ビルドエラー / 画面が真っ白 (`Cannot find module './xxx.js'`)
+
+`npm run dev` 起動中に `npm run build` を実行すると、両者が `.next` を取り合って壊れる。dev を止めてから:
 
 ```bash
 rm -rf .next
-npm run build
-```
-
----
-
-## Firebase 関連
-
-### Auth エラー
-
-- Firebase Console → Authentication → Sign-in method → メール/パスワード が有効か確認
-- `.env.local` の `NEXT_PUBLIC_FIREBASE_*` が正しく設定されているか確認
-
-### Firestore 接続エラー
-
-- Firebase Console → Firestore Database が作成済みか確認
-- セキュリティルール (`firestore.rules`) が適切か確認
-
-### 環境変数確認
-
-```bash
-# Next.js で NEXT_PUBLIC_ 変数の確認
-node -e "require('dotenv').config({path:'.env.local'}); console.log(process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID)"
+npm run dev
 ```
 
 ---
@@ -67,7 +46,7 @@ NODE_OPTIONS="--max-old-space-size=4096" npm run build
 
 ### GitHub Actions デプロイ失敗
 
-1. リポジトリ Settings → Secrets で Firebase 設定が正しいか確認
+1. リポジトリ Settings → Secrets の `FIREBASE_DEPLOY_SA_KEY` が有効か確認
 2. `.github/workflows/` の workflow ファイルを確認
 3. Actions タブでエラーログを確認
 
@@ -89,11 +68,8 @@ Server Component でクライアント側 API を使っているケース。
 
 ## よくある質問
 
-**Q: 管理画面にアクセスできない**  
-A: `/system/login` でログイン。管理者アカウントがない場合は [ADMIN_ACCESS.md](../setup/ADMIN_ACCESS.md) 参照。
+**Q: 年末年始のお知らせが表示されない**  
+A: `src/data/specialSchedule.ts` の `showFrom`〜`showUntil` の期間外では表示されない (正常動作)。
 
-**Q: Google Calendar の予約が表示されない**  
-A: `NEXT_PUBLIC_GOOGLE_API_KEY` と `NEXT_PUBLIC_GOOGLE_CALENDAR_ID` の設定確認。[GOOGLE_CALENDAR_SETUP.md](../setup/GOOGLE_CALENDAR_SETUP.md) 参照。
-
-**Q: AdSense 広告が表示されない**  
-A: localhost では表示されない (正常動作)。本番環境で審査通過後に表示される。
+**Q: GA4 / Google Ads の計測が送られない**  
+A: プレビューチャネルでは計測 ID を渡していないため送られない (正常動作)。localhost では `.env.local` に ID を入れたときだけ送られる。
