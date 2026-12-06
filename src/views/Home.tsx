@@ -5,6 +5,7 @@ import dynamic from 'next/dynamic';
 import appConfig from '../config/appConfig';
 import logger from '../utils/logger';
 import { trackLineClick, trackTelClick } from '../services/analyticsService';
+import SpecialScheduleSection, { useActiveSpecialSchedule } from '../components/SpecialScheduleSection';
 import './HeroBackground.css';
 import './Home.css';
 
@@ -60,6 +61,7 @@ const Home = memo(() => {
   };
 
   const shop = appConfig.shop as ShopConfig;
+  const specialSchedule = useActiveSpecialSchedule();
   const lineUrl = (shop.lineUrl ?? (appConfig.social as { line: { url: string } }).line.url) as string;
 
   return (
@@ -117,6 +119,7 @@ const Home = memo(() => {
         </div>
       </section>
 
+      <SpecialScheduleSection />
       <MenuDiagnosis />
       <ConcernSection />
       <FlowSection />
@@ -252,6 +255,11 @@ const Home = memo(() => {
                 <h3>月〜水・金〜日・祝</h3>
                 <p className="hours-time">{shop.hours?.weekday ?? '10:00 - 20:00'}</p>
                 <p className="hours-note">定休日：木曜日</p>
+                {specialSchedule && (
+                  <p className="hours-note hours-special-note">
+                    ※年末年始の営業日は<a href="#special-schedule">こちら</a>
+                  </p>
+                )}
               </div>
             </div>
             {shop.notes && shop.notes.length > 0 && (

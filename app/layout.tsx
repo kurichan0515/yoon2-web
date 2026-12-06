@@ -3,6 +3,8 @@ import Script from 'next/script';
 import FontLoader from './font-loader';
 import appConfig from '../src/config/appConfig';
 import { MENU_DATA } from '../src/data/menuData';
+import { SPECIAL_SCHEDULES } from '../src/data/specialSchedule';
+import { getJstDateString } from '../src/utils/specialSchedule';
 import '../src/App.css';
 
 // プレビューチャネル（PRごとの確認用URL）向けビルド。計測タグを読み込まず、検索結果にも出さない
@@ -51,6 +53,21 @@ export const viewport: Viewport = {
   themeColor: '#000000',
 };
 
+// 年末年始などの臨時休業・臨時営業。ビルド時点で表示終了日（showUntil）を過ぎたものは出さない
+function buildSpecialOpeningHours() {
+  const today = getJstDateString(new Date());
+  return SPECIAL_SCHEDULES
+    .filter(s => today <= s.showUntil)
+    .flatMap(s => s.days)
+    .map(d => ({
+      '@type': 'OpeningHoursSpecification',
+      validFrom: d.date,
+      validThrough: d.date,
+      opens: d.type === 'closed' ? '00:00' : '10:00',
+      closes: d.type === 'closed' ? '00:00' : '20:00',
+    }));
+}
+
 const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'BeautySalon',
@@ -78,6 +95,7 @@ const localBusinessSchema = {
       closes: '20:00',
     },
   ],
+  specialOpeningHoursSpecification: buildSpecialOpeningHours(),
   priceRange: '¥3,500-¥17,500',
   paymentAccepted: '現金, クレジットカード, 電子マネー',
   currenciesAccepted: 'JPY',

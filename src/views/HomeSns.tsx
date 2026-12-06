@@ -10,6 +10,7 @@ import { trackPageView as trackGoogleAdsPageView } from '../services/googleAdsSe
 import { FAQ_DATA } from '../data/faqData';
 import { MENU_DATA, HOTPEPPER_URL } from '../data/menuData';
 import { trackHotpepperClick, trackLineClick, trackTelClick } from '../services/analyticsService';
+import SpecialScheduleSection from '../components/SpecialScheduleSection';
 import './HomeSns.css';
 import './HeroBackground.css';
 
@@ -687,6 +688,7 @@ const HomeSns = () => {
             </div>
           </div>
         )}
+        <SpecialScheduleSection variant="dark" />
         {shop.notes && shop.notes.length > 0 && (
           <div className="bg-[#161B22] p-4 sm:p-6 md:p-8 border border-white/5">
             <h3 className="text-white text-sm sm:text-base md:text-lg mb-1 tracking-wide">営業時間</h3>
