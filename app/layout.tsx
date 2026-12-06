@@ -96,11 +96,11 @@ const menuPrice = (id: string) => {
 };
 
 const SERVICES = [
-  { name: 'イヤーエステ', menuId: 'ear-40-new', description: 'イヤースコープで見ながら行う耳かき・耳掃除と、耳まわりのケアで顔まわりもすっきり' },
+  { name: 'イヤーエステ', menuId: 'ear-40-new', description: 'イヤースコープで見ながら行う耳かき・耳掃除と、耳まわりのケア' },
   { name: 'イヤーエステ×オイルリンパ', menuId: 'ear-oil-100-new', description: 'イヤーエステ40分とオイルリンパを組み合わせたセットコース' },
   { name: 'オイルリンパ', menuId: 'oil-90-new', description: '3種から選べるオイルを使用した全身リンパトリートメント' },
   { name: 'ヘッドスパ', menuId: 'headspa-40', description: '耳まわりからほぐすドライヘッドスパで頭と首のこわばりをリセット' },
-  { name: '耳つぼ', menuId: 'mimitubo-regular', description: '耳のツボを刺激し自律神経を整えるリラクゼーション施術（ジュエリー込み）' },
+  { name: '耳つぼ', menuId: 'mimitubo-regular', description: '耳つぼをやさしくもみほぐし、お好みのジュエリーをつけるリラクゼーションメニュー' },
 ];
 
 const serviceSchema = {

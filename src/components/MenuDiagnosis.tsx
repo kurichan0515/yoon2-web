@@ -62,7 +62,7 @@ function MenuDiagnosis() {
                 料金・詳細を見る
                 <span className="visually-hidden">（イヤーエステ）</span>
               </button>
-              <Link href="/menu/ear-este" className="diagnosis-card-more-link">
+              <Link href="/menu/ear-este/" className="diagnosis-card-more-link">
                 詳しく見る
                 <span aria-hidden="true"> →</span>
               </Link>
@@ -90,7 +90,7 @@ function MenuDiagnosis() {
                 料金・詳細を見る
                 <span className="visually-hidden">（オイルリンパ）</span>
               </button>
-              <Link href="/menu/oil-lymph" className="diagnosis-card-more-link">
+              <Link href="/menu/oil-lymph/" className="diagnosis-card-more-link">
                 詳しく見る
                 <span aria-hidden="true"> →</span>
               </Link>

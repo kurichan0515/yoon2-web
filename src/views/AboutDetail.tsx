@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import appConfig from '../config/appConfig';
 import Breadcrumb from '../components/common/Breadcrumb';
 import ReservationCTA from '../components/common/ReservationCTA';
@@ -69,6 +70,9 @@ export default function AboutDetail() {
             </p>
             <p>
               オープンから今日まで数年、口コミやご紹介を通じて少しずつお客様の輪が広がり、女性の方はもちろん、最近では男性のお客様にもご利用いただけるサロンへと育ってきました。「ここに来るとほっとする」と言っていただけることが、何よりの励みです。
+            </p>
+            <p>
+              <Link href="/menu/ear-este/" className="detail-cert-link">イヤーエステ（見える耳かき）とは？施術の流れと料金を見る →</Link>
             </p>
           </div>
         </div>

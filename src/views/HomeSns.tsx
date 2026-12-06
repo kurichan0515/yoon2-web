@@ -197,7 +197,7 @@ const DIAGNOSIS_CARDS: DiagnosisCard[] = [
     target: '自分の耳の中を見てみたい方、休んでも疲れが取れない方へ',
     contents: ['イヤースコープで見る耳かき', '耳まわりもやさしくほぐす'],
     desc: 'モニターを見ながらのプロの耳掃除で、耳の中をすっきり綺麗にしながら、耳まわりもやさしくほぐす愛媛県初の新感覚メニュー。',
-    images: ['/images/menus/ear-treatment-2.jpg'], detailHref: '/menu/ear-este',
+    images: ['/images/menus/ear-treatment-2.jpg'], detailHref: '/menu/ear-este/',
     cardClass: 'bg-[#2563EB]', tagClass: 'text-white', textClass: 'text-white', bulletClass: 'text-white', dividerClass: 'bg-white/40',
     btnClass: 'bg-white text-[#2563EB] hover:bg-white/90',
   },
@@ -206,7 +206,7 @@ const DIAGNOSIS_CARDS: DiagnosisCard[] = [
     target: '冷えやむくみ・全身の疲れをリセットしたい方へ',
     contents: ['全身オイルトリートメント', 'リンパの流れを整える'],
     desc: '3種から選べるオイルでリンパの滞りをじっくり丁寧に流し、冷えやむくみ、身体の重だるさが気になる方に。深いリラックスの時間をお過ごしいただけます。',
-    images: ['/images/menus/oil-treatment.jpg'], detailHref: '/menu/oil-lymph',
+    images: ['/images/menus/oil-treatment.jpg'], detailHref: '/menu/oil-lymph/',
     cardClass: 'bg-[#047857]', tagClass: 'text-white', textClass: 'text-white', bulletClass: 'text-white', dividerClass: 'bg-white/40',
     btnClass: 'bg-white text-[#047857] hover:bg-white/90',
   },
@@ -318,7 +318,7 @@ function FlowSnsSection() {
 
 // ---- ReviewsSnsSection ----
 const SNS_REVIEWS = [
-  { id: 'r1', text: '耳の中をスコープで確認しながら施術。不眠も改善して、通う価値しかないです！', age: '30代女性' },
+  { id: 'r1', text: '耳の中をスコープで確認しながら施術。通う価値しかないです！', age: '30代女性' },
   { id: 'r2', text: '完全個室で男性でも安心。仕事疲れが施術後スッと消えました。',              age: '40代男性' },
   { id: 'r3', text: 'オイルリンパと耳のセットで全身ぽかぽか。気づいたら寝ていました。',        age: '20代女性' },
 ];
