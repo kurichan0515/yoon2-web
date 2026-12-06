@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, memo, RefCallback } from 'react';
+import Link from 'next/link';
 import { Building2, Waves, HeartHandshake, Store, Briefcase } from 'lucide-react';
 import appConfig from '../config/appConfig';
 import { trackLineClick } from '../services/analyticsService';
@@ -67,6 +68,11 @@ const Event = memo(() => {
               </li>
             ))}
           </ul>
+          <p className="event-facilities-note">
+            イベントで体験いただくのは、サロンと同じイヤーエステ（見える耳かき）です。
+            <br />
+            <Link href="/menu/ear-este/">イヤーエステについて詳しく見る →</Link>
+          </p>
         </div>
       </section>
 

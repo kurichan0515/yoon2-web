@@ -117,6 +117,19 @@
 }
 
 /* 対象施設セクション */
+.event-facilities-note {
+  max-width: 560px;
+  margin: var(--spacing-xl) auto 0;
+  text-align: center;
+  color: var(--color-text-secondary);
+  line-height: 1.9;
+}
+
+.event-facilities-note a {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
 .event-facilities-section {
   background-color: var(--color-white);
 }

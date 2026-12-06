@@ -3,12 +3,12 @@ import PublicLayout from '../../src/layouts/PublicLayout';
 import AboutDetail from '../../src/views/AboutDetail';
 
 export const metadata: Metadata = {
-  title: 'yoon²について｜愛媛県松山市の耳つぼ・イヤーエステ専門サロン',
-  description: '愛媛県松山市北久米のイヤーエステ・耳つぼ専門サロンyoon²のご紹介ページ。お店が生まれた経緯や大切にしている想い、オーナー紹介、店舗情報を掲載しています。ご予約・ご相談は公式LINEから承っております。',
+  title: 'yoon²について｜松山市北久米の耳かき・イヤーエステ専門店',
+  description: '愛媛県松山市北久米の耳かき・イヤーエステ専門店yoon²のご紹介ページ。お店が生まれた経緯や大切にしている想い、オーナー紹介、店舗情報を掲載しています。ご予約・ご相談は公式LINEから承っております。',
   openGraph: {
     type: 'website',
-    title: 'yoon²について｜愛媛県松山市の耳つぼ・イヤーエステ専門サロン',
-    description: '愛媛県松山市北久米のイヤーエステ・耳つぼ専門サロンyoon²のご紹介。お店が生まれた経緯や大切にしている想いを掲載。',
+    title: 'yoon²について｜松山市北久米の耳かき・イヤーエステ専門店',
+    description: '愛媛県松山市北久米の耳かき・イヤーエステ専門店yoon²のご紹介。お店が生まれた経緯や大切にしている想いを掲載。',
     url: 'https://yoon2.com/about/',
     siteName: 'yoon²',
     locale: 'ja_JP',
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'yoon²について｜愛媛県松山市の耳つぼ・イヤーエステ専門サロン',
-    description: '愛媛県松山市北久米のイヤーエステ・耳つぼ専門サロンyoon²のご紹介。お店が生まれた経緯や大切にしている想いを掲載。',
+    title: 'yoon²について｜松山市北久米の耳かき・イヤーエステ専門店',
+    description: '愛媛県松山市北久米の耳かき・イヤーエステ専門店yoon²のご紹介。お店が生まれた経緯や大切にしている想いを掲載。',
     images: ['https://yoon2.com/images/about/concept-interior.jpg'],
   },
   alternates: {
