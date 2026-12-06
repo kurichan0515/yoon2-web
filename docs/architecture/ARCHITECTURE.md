@@ -73,7 +73,6 @@ src/
 │   └── global.d.ts           # window.gtag 等の型定義
 │
 ├── utils/
-│   ├── configValidator.ts
 │   ├── logger.ts
 │   ├── seoHelper.ts
 │   ├── specialSchedule.ts    # 特別営業日の表示判定

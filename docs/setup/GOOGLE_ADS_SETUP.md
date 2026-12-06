@@ -137,8 +137,8 @@ yoon²ゆんゆんで深いリラクゼーション体験
 
 ```env
 # Google Ads設定
-REACT_APP_GOOGLE_ADS_CONVERSION_ID=AW-1234567890
-REACT_APP_GOOGLE_ADS_ENABLED=true
+NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID=AW-1234567890
+NEXT_PUBLIC_GOOGLE_ADS_ENABLED=true
 ```
 
 ### ステップ3: トラッキングコードの確認
@@ -175,8 +175,8 @@ REACT_APP_GOOGLE_ADS_ENABLED=true
 
 ```env
 # Google Ads コンバージョン設定
-REACT_APP_GOOGLE_ADS_CONVERSION_ID=AW-1234567890
-REACT_APP_GOOGLE_ADS_CONVERSION_LABEL=AbC-dEfG-hIjK-lMnO
+NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID=AW-1234567890
+NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_LABEL=AbC-dEfG-hIjK-lMnO
 ```
 
 ### ステップ3: コンバージョン追跡の実装
@@ -290,11 +290,11 @@ const handleSubmit = async (formData) => {
    - ブラウザの開発者ツールでネットワークリクエストを確認
 
 2. **コンバージョンIDが間違っている**
-   - `.env`ファイルの`REACT_APP_GOOGLE_ADS_CONVERSION_ID`を確認
+   - `.env`ファイルの`NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID`を確認
    - Google Adsダッシュボードで正しいIDを確認
 
 3. **コンバージョンラベルが設定されていない**
-   - `.env`ファイルの`REACT_APP_GOOGLE_ADS_CONVERSION_LABEL`を確認
+   - `.env`ファイルの`NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_LABEL`を確認
    - コンバージョンアクション設定でラベルを確認
 
 ### クリック単価（CPC）が高い
@@ -424,7 +424,7 @@ trackEvent('service_detail_view', {
 4. ✅ コンバージョン追跡を設定
    - Google Adsダッシュボードでコンバージョンアクションを作成
    - `.env`ファイルにコンバージョンIDとラベルを設定
-   - `REACT_APP_GOOGLE_ADS_ENABLED=true`に設定
+   - `NEXT_PUBLIC_GOOGLE_ADS_ENABLED=true`に設定
 5. ✅ 広告を開始
 6. ✅ パフォーマンスを監視して最適化
 
@@ -434,14 +434,14 @@ trackEvent('service_detail_view', {
 
 ```env
 # Google Ads設定
-REACT_APP_GOOGLE_ADS_CONVERSION_ID=AW-1234567890
-REACT_APP_GOOGLE_ADS_CONVERSION_LABEL=AbC-dEfG-hIjK-lMnO
-REACT_APP_GOOGLE_ADS_ENABLED=true
+NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID=AW-1234567890
+NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_LABEL=AbC-dEfG-hIjK-lMnO
+NEXT_PUBLIC_GOOGLE_ADS_ENABLED=true
 ```
 
 **注意**: 
-- `REACT_APP_GOOGLE_ADS_CONVERSION_ID`は、Google Adsダッシュボードの「ツールと設定」→「設定」→「アカウント設定」→「Googleタグ」で確認できます。
-- `REACT_APP_GOOGLE_ADS_CONVERSION_LABEL`は、コンバージョンアクション作成時に取得できます。
+- `NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID`は、Google Adsダッシュボードの「ツールと設定」→「設定」→「アカウント設定」→「Googleタグ」で確認できます。
+- `NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_LABEL`は、コンバージョンアクション作成時に取得できます。
 - 環境変数を変更した後は、アプリケーションを再起動してください。
 
 ---

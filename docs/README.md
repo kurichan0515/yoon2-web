@@ -30,20 +30,14 @@ docs/
 
 - [QUICK_START.md](setup/QUICK_START.md) — 開発環境クイックスタート
 - [ENVIRONMENT_SETUP.md](setup/ENVIRONMENT_SETUP.md) — 環境変数
-- [DETAILED_SETUP.md](setup/DETAILED_SETUP.md) — 詳細セットアップ
-- [CONFIGURATION_GUIDE.md](setup/CONFIGURATION_GUIDE.md) — 設定ガイド
-- [SECURITY.md](setup/SECURITY.md) — セキュリティ
-- [ADSENSE_SETUP.md](setup/ADSENSE_SETUP.md) — AdSense 設定
-- [ADSENSE_POLICY_CHECK.md](setup/ADSENSE_POLICY_CHECK.md) — AdSense ポリシー
+- [CONFIGURATION_GUIDE.md](setup/CONFIGURATION_GUIDE.md) — 店舗情報・料金・営業日の変え方
 - [GOOGLE_ADS_SETUP.md](setup/GOOGLE_ADS_SETUP.md) — Google Ads 設定
 - [GITHUB_AUTH_SETUP.md](setup/GITHUB_AUTH_SETUP.md) — GitHub 認証
 - [GIT_CRYPT_SETUP.md](setup/GIT_CRYPT_SETUP.md) — git-crypt
 
 ## デプロイ (deployment/)
 
-- [DEPLOYMENT.md](deployment/DEPLOYMENT.md) — デプロイ手順
-- [DEPLOY_INSTRUCTIONS.md](deployment/DEPLOY_INSTRUCTIONS.md) — 簡易手順
-- [GITHUB_ACTIONS_SETUP.md](deployment/GITHUB_ACTIONS_SETUP.md) — GitHub Actions
+- [DEPLOYMENT.md](deployment/DEPLOYMENT.md) — デプロイ (本番・プレビュー・GitHub Actions)
 - [CUSTOM_DOMAIN_SETUP.md](deployment/CUSTOM_DOMAIN_SETUP.md) — カスタムドメイン
 - [SSL_VERIFICATION.md](deployment/SSL_VERIFICATION.md) — SSL 検証
 - [GOOGLE_SEARCH_CONSOLE_SETUP.md](deployment/GOOGLE_SEARCH_CONSOLE_SETUP.md) — Search Console
