@@ -2,7 +2,7 @@
 
 ## 前提条件
 
-- Node.js v18 以上
+- Node.js 22 (CI と同じ)
 - npm
 - Git
 
@@ -21,16 +21,13 @@ cp env.example .env.local
 # .env.local を編集
 ```
 
-必須の環境変数 (詳細は `env.example` 参照):
-- `NEXT_PUBLIC_FIREBASE_*` — Firebase 設定
-- `NEXT_PUBLIC_GOOGLE_API_KEY` — Google Calendar API
-- `NEXT_PUBLIC_GOOGLE_CALENDAR_ID` — カレンダー ID
+環境変数は SNS URL と計測 ID (GA4 / Google Ads) のみ。未設定でも開発サーバーは動く。詳細は `env.example` 参照。
 
 ## 開発サーバー起動
 
 ```bash
 npm run dev
-# http://localhost:3000
+# http://localhost:4000
 ```
 
 ## ビルド・テスト
@@ -38,15 +35,10 @@ npm run dev
 ```bash
 npm run build     # 本番ビルド (静的エクスポート)
 npm test          # テスト実行 (jest)
-npx tsc --noEmit  # 型チェック
+npm run typecheck # 型チェック
 ```
 
 ## デプロイ
 
 main ブランチに push → GitHub Actions が自動デプロイ。  
 詳細: [deployment/DEPLOYMENT.md](../deployment/DEPLOYMENT.md)
-
-## 管理画面
-
-`/system/login` — Firebase Auth でログイン。  
-初期管理者アカウント作成: [ADMIN_ACCESS.md](ADMIN_ACCESS.md)

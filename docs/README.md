@@ -53,8 +53,6 @@ docs/
 
 - [PROJECT_STATUS.md](development/PROJECT_STATUS.md) — プロジェクト状況
 - [IMPLEMENTATION_ROADMAP.md](development/IMPLEMENTATION_ROADMAP.md) — ロードマップ
-- [COST_OPTIMIZATION.md](development/COST_OPTIMIZATION.md) — コスト最適化
-- [USAGE_ESTIMATE.md](development/USAGE_ESTIMATE.md) — 利用量見積もり
 
 ## ガイド (guides/)
 

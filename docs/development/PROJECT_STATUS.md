@@ -1,6 +1,6 @@
 # プロジェクト状況
 
-最終更新: 2026-06-02
+最終更新: 2026-12-06
 
 ## 現在の状態
 
@@ -19,26 +19,33 @@
 
 **デプロイ・機能:**
 - [x] Firebase Hosting + GitHub Actions 自動デプロイ
-- [x] Google AdSense 統合
+- [x] Google AdSense 撤去 (LCP改善・ブランド保護)
 - [x] Google Ads コンバージョン計測
 - [x] Google Analytics (GA4) 統合
 - [x] SEO: 構造化データ (JSON-LD)・OGP・viewport
 - [x] 画像 WebP 化・遅延読み込み最適化
+- [x] メニュー詳細ページ (イヤーエステ / 耳つぼ / オイルリンパ)・サロン紹介・出張イベントページ
+- [x] 特別営業日 (年末年始など) セクション
 
 ## ルート
 
 ```
-/         → ホーム
-/sns      → SNS導線ページ
-/privacy  → プライバシーポリシー
+/                  → ホーム
+/about             → サロン紹介
+/menu/ear-este     → イヤーエステ詳細
+/menu/mimitsubo    → 耳つぼ詳細
+/menu/oil-lymph    → オイルリンパ詳細
+/event             → 出張イベント募集
+/sns               → SNS導線ページ
+/privacy           → プライバシーポリシー
 ```
 
-## ビルド / テスト状態
+## ビルド / テスト
 
 ```bash
-npm run build      # ✅ 成功 (3ルート)
-npm test           # ✅ 2テスト全パス
-npm run typecheck  # ✅ エラーなし
+npm run build
+npm test
+npm run typecheck
 ```
 
 ## 本番 URL
