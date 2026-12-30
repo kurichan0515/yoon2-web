@@ -366,7 +366,7 @@ const Button = ({ children, variant = 'primary' }) => {
 
 - [デザインシステム実装ファイル](../../src/constants/theme.ts)
 - [既存のデザインガイド](../images/COLOR_HARMONY_GUIDE.md)
-- [デザインコンセプト](../images/DESIGN_CONCEPT_PROMPT.md)
+- [デザインコンセプト](../images/DESIGN_CONCEPT_PROMPT_SHORT.md)
 
 ---
 
